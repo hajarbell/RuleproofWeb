@@ -2772,6 +2772,16 @@ w.addEventListener("mouseenter",function(){clearInterval(t)});w.addEventListener
 .uc3.cs article{top:30px!important}
 .uc3.cs article[data-o="1"],.uc3.cs article[data-o="-1"]{opacity:.88!important;filter:saturate(.7)}
 </style>
+<style id="sk-ind">
+html body section.hero.tr-hero,html body section.cta.cta-blue{border-radius:16px!important}
+html body .pc3-c,html body .tl-view,html body .tl-grp,html body .tl-card,html body .tl-q,html body .sk-partner,html body figure.cvm,html body figure.vf-bleed,html body section .card{border-radius:12px!important}
+html body section.hero.tr-hero.dark.hero-dk .split h1{font-size:45.22px!important;line-height:1.14!important;font-weight:600!important}
+html body .eyebrow{font-size:12px!important;font-weight:650!important;letter-spacing:1.2px!important}
+html body .pc3-c p,html body .tl-b p,html body figure.cvm p,html body section .head p{font-size:16px!important;color:#4A4D6E!important}
+html body section.hero.tr-hero .split p,html body .cta-blue p,html body .wrap p.sk-note{font-size:16px!important;color:#C9D3FF!important}
+@media(max-width:700px){html body section.hero.tr-hero.dark.hero-dk .split h1{font-size:34px!important}}
+</style>
+
 <script>(function(){var r=document.getElementById("ucs");if(!r)return;var c=[].slice.call(r.children),d=[].slice.call(r.parentNode.querySelectorAll(".ucs-dots button")),a=0,t,x0=null,rm=matchMedia("(prefers-reduced-motion:reduce)").matches;function go(n){a=(n+c.length)%c.length;c.forEach(function(e,i){var o=(i-a+c.length)%c.length;e.setAttribute("data-o",o==0?0:o==1?1:-1)});d.forEach(function(b,i){b.setAttribute("aria-selected",i==a)})}function run(){if(rm)return;clearInterval(t);t=setInterval(function(){go(a+1)},6500)}d.forEach(function(b,i){b.addEventListener("click",function(){go(i);run()})});c.forEach(function(e,i){e.addEventListener("click",function(){if(i!=a){go(i);run()}})});r.addEventListener("pointerdown",function(e){x0=e.clientX});r.addEventListener("pointerup",function(e){if(x0===null)return;var dx=e.clientX-x0;x0=null;if(Math.abs(dx)>40){go(a+(dx<0?1:-1));run()}});r.parentNode.addEventListener("mouseenter",function(){clearInterval(t)});r.parentNode.addEventListener("mouseleave",run);run()})()</script>
 </section>
 <!-- PARTNER BANNER (navy, mid-page) -->
